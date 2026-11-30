@@ -1,0 +1,18 @@
+# virtual environment
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
+
+# environment variables
+.env
+
+# datasets
+train.csv
+test.csv
+submission.csv
+sample_submission.csv
