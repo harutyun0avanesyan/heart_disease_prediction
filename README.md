@@ -124,7 +124,7 @@ Dataset files and generated submissions can be excluded from the repository usin
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/harutyun0avanesyan/heart_disease_prediction
 cd heart-disease-prediction
 ```
 
